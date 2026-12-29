@@ -75,6 +75,16 @@ export const websites: WebsiteCategory[] = [
         category: 'Creative / Artsy',
         websites: [
             {
+                id: 'lobbyclip-photo-layout',
+                title: 'LobbyClip',
+                description: 'Free two-photo layout previews and PNG downloads, with a separate paid duo-video feature.',
+                fullDescription: 'Arrange two photos into a layout and download a PNG in the browser without sign-in or payment. The separate Hotel Lobby-style duo-video generator starts at $4.99 without a subscription. Its one-time 3-second 480p trial requires Google login during the daily trial window and availability.',
+                url: 'https://www.lobbyclip.com/',
+                category: 'Creative / Artsy',
+                features: ['Two-photo layouts', 'Free PNG downloads', 'No sign-in for layouts', 'Separate paid video generation'],
+                icon: '📷'
+            },
+            {
                 id: 'silk-art',
                 title: 'Silk (Weave Silk)',
                 description: 'Interactive generative art tool — draw flowing symmetrical designs.',
